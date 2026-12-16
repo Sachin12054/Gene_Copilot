@@ -1,0 +1,522 @@
+{
+  "metadata": {
+    "input_vcf": "C:\\Users\\sachi\\Desktop\\Amrita\\Sem-7\\DNA\\Project\\data\\processed\\inference\\sample_patient_grch38.vcf",
+    "reference_assembly": "GRCh38",
+    "model_champion": "XGBoost (Gene-Held-Out Split 2)",
+    "total_variants_scored": 10,
+    "generated_timestamp": "2026-10-15T20:05:21Z",
+    "clinical_disclaimer": "DISCLAIMER: Prioritization scores represent mathematical ranking scores (0.0 to 1.0) from gradient-boosted decision trees. They are NOT clinical diagnostic probabilities or proof of disease causality. Clinical confirmation requires formal ACMG/AMP curation."
+  },
+  "ranked_candidates": [
+    {
+      "priority_rank": 1,
+      "variant_id_norm": "17-43093215-TAC-T",
+      "rs_id": "rs886040024",
+      "source_vcf_id": "rs886040024",
+      "rs_id_status": "confirmed",
+      "rs_id_details": "Confirmed exact allele match on GRCh38 (chr17:43093215 TAC>T matches rs886040024).",
+      "gene_symbol": "BRCA1",
+      "consequence": "frameshift_variant",
+      "annotation_status": "cached",
+      "ref_len": 3,
+      "alt_len": 1,
+      "indel_length_delta": -2,
+      "is_snv": 0,
+      "gc_content_ref": 0.3333,
+      "is_coding_frameshift": 1,
+      "is_inframe_indel": 0,
+      "clingen_is_definitive": 1,
+      "sift_score": NaN,
+      "polyphen_score": NaN,
+      "gnomad_af": NaN,
+      "transition_transversion": "NON_SNV",
+      "variant_type": "Deletion",
+      "clingen_moi": "AD",
+      "prioritization_score": 0.8518,
+      "model_classification": "Prioritized Candidate (Pathogenic-like)",
+      "top_shap_features": [
+        {
+          "feature": "num__is_snv",
+          "feature_value": 0.0,
+          "shap_log_odds": 1.9043,
+          "effect_on_score": "Increases Model Score (+)",
+          "interpretation": "For this prediction, the non-SNV feature contributes positively to the model output. This reflects a learned association in the training data and is not evidence of biological causality."
+        },
+        {
+          "feature": "cat__clingen_moi_AD",
+          "feature_value": 1.0,
+          "shap_log_odds": -0.3851,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "Gene inheritance pattern (AD) contributes -0.385 to log-odds"
+        },
+        {
+          "feature": "num__gc_content_ref",
+          "feature_value": 0.3333,
+          "shap_log_odds": -0.3497,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "num__gc_content_ref = 0.3333 contributes -0.350 to log-odds"
+        }
+      ],
+      "clingen_evidence_status": "Definitive"
+    },
+    {
+      "priority_rank": 2,
+      "variant_id_norm": "20-58909994-G-T",
+      "rs_id": "rs2146291027",
+      "source_vcf_id": "rs2146291027",
+      "rs_id_status": "confirmed",
+      "rs_id_details": "Confirmed exact allele match on GRCh38 (chr20:58909994 G>T matches rs2146291027).",
+      "gene_symbol": "GNAS",
+      "consequence": "missense_variant",
+      "annotation_status": "cached",
+      "ref_len": 1,
+      "alt_len": 1,
+      "indel_length_delta": 0,
+      "is_snv": 1,
+      "gc_content_ref": 1.0,
+      "is_coding_frameshift": 0,
+      "is_inframe_indel": 0,
+      "clingen_is_definitive": 0,
+      "sift_score": 0.0,
+      "polyphen_score": 0.982,
+      "gnomad_af": NaN,
+      "transition_transversion": "TRANSVERSION",
+      "variant_type": "single nucleotide variant",
+      "clingen_moi": "Uncurated",
+      "prioritization_score": 0.8221,
+      "model_classification": "Prioritized Candidate (Pathogenic-like)",
+      "top_shap_features": [
+        {
+          "feature": "num__polyphen_score",
+          "feature_value": 0.982,
+          "shap_log_odds": 2.2306,
+          "effect_on_score": "Increases Model Score (+)",
+          "interpretation": "PolyPhen score (0.982) contributes +2.231 to log-odds"
+        },
+        {
+          "feature": "num__clingen_is_definitive",
+          "feature_value": 0.0,
+          "shap_log_odds": -0.715,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "Definitive ClinGen curation (0.0) contributes -0.715 to log-odds"
+        },
+        {
+          "feature": "num__is_snv",
+          "feature_value": 1.0,
+          "shap_log_odds": -0.2911,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "SNV status (is_snv=1.0) contributes -0.291 to log-odds"
+        }
+      ],
+      "clingen_evidence_status": "No ClinGen Curation"
+    },
+    {
+      "priority_rank": 3,
+      "variant_id_norm": "17-76540193-C-T",
+      "rs_id": "rs527451635",
+      "source_vcf_id": "rs527451635",
+      "rs_id_status": "confirmed",
+      "rs_id_details": "Confirmed exact allele match on GRCh38 (chr17:76540193 C>T matches rs527451635).",
+      "gene_symbol": "PRCD",
+      "consequence": "stop_gained",
+      "annotation_status": "cached",
+      "ref_len": 1,
+      "alt_len": 1,
+      "indel_length_delta": 0,
+      "is_snv": 1,
+      "gc_content_ref": 1.0,
+      "is_coding_frameshift": 0,
+      "is_inframe_indel": 0,
+      "clingen_is_definitive": 0,
+      "sift_score": NaN,
+      "polyphen_score": NaN,
+      "gnomad_af": 7.638e-06,
+      "transition_transversion": "TRANSITION",
+      "variant_type": "single nucleotide variant",
+      "clingen_moi": "Uncurated",
+      "prioritization_score": 0.6451,
+      "model_classification": "Prioritized Candidate (Pathogenic-like)",
+      "top_shap_features": [
+        {
+          "feature": "num__gnomad_af",
+          "feature_value": 0.0,
+          "shap_log_odds": 0.8616,
+          "effect_on_score": "Increases Model Score (+)",
+          "interpretation": "gnomAD allele frequency (0.0) contributes +0.862 to log-odds"
+        },
+        {
+          "feature": "num__clingen_is_definitive",
+          "feature_value": 0.0,
+          "shap_log_odds": -0.3947,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "Definitive ClinGen curation (0.0) contributes -0.395 to log-odds"
+        },
+        {
+          "feature": "num__is_snv",
+          "feature_value": 1.0,
+          "shap_log_odds": -0.3085,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "SNV status (is_snv=1.0) contributes -0.308 to log-odds"
+        }
+      ],
+      "clingen_evidence_status": "No ClinGen Curation"
+    },
+    {
+      "priority_rank": 4,
+      "variant_id_norm": "8-74350482-G-A",
+      "rs_id": "rs199612265",
+      "source_vcf_id": "rs199612265",
+      "rs_id_status": "confirmed",
+      "rs_id_details": "Confirmed exact allele match on GRCh38 (chr8:74350482 G>A matches rs199612265).",
+      "gene_symbol": "GDAP1",
+      "consequence": "synonymous_variant",
+      "annotation_status": "cached",
+      "ref_len": 1,
+      "alt_len": 1,
+      "indel_length_delta": 0,
+      "is_snv": 1,
+      "gc_content_ref": 1.0,
+      "is_coding_frameshift": 0,
+      "is_inframe_indel": 0,
+      "clingen_is_definitive": 1,
+      "sift_score": NaN,
+      "polyphen_score": NaN,
+      "gnomad_af": 1.986e-05,
+      "transition_transversion": "TRANSITION",
+      "variant_type": "single nucleotide variant",
+      "clingen_moi": "SD",
+      "prioritization_score": 0.4313,
+      "model_classification": "Lower Priority (Benign-like)",
+      "top_shap_features": [
+        {
+          "feature": "num__gnomad_af",
+          "feature_value": 0.0,
+          "shap_log_odds": -0.6653,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "gnomAD allele frequency (0.0) contributes -0.665 to log-odds"
+        },
+        {
+          "feature": "num__clingen_is_definitive",
+          "feature_value": 1.0,
+          "shap_log_odds": 0.3708,
+          "effect_on_score": "Increases Model Score (+)",
+          "interpretation": "Definitive ClinGen curation (1.0) contributes +0.371 to log-odds"
+        },
+        {
+          "feature": "num__is_snv",
+          "feature_value": 1.0,
+          "shap_log_odds": -0.3428,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "SNV status (is_snv=1.0) contributes -0.343 to log-odds"
+        }
+      ],
+      "clingen_evidence_status": "Definitive"
+    },
+    {
+      "priority_rank": 5,
+      "variant_id_norm": "1-155205500-A-G",
+      "rs_id": NaN,
+      "source_vcf_id": NaN,
+      "rs_id_status": "novel",
+      "rs_id_details": "No dbSNP rsID specified in source VCF record.",
+      "gene_symbol": "GBA1",
+      "consequence": "unknown",
+      "annotation_status": "unannotated",
+      "ref_len": 1,
+      "alt_len": 1,
+      "indel_length_delta": 0,
+      "is_snv": 1,
+      "gc_content_ref": 0.0,
+      "is_coding_frameshift": 0,
+      "is_inframe_indel": 0,
+      "clingen_is_definitive": 1,
+      "sift_score": NaN,
+      "polyphen_score": NaN,
+      "gnomad_af": NaN,
+      "transition_transversion": "TRANSITION",
+      "variant_type": "single nucleotide variant",
+      "clingen_moi": "AD",
+      "prioritization_score": 0.2853,
+      "model_classification": "Lower Priority (Benign-like)",
+      "top_shap_features": [
+        {
+          "feature": "num__is_snv",
+          "feature_value": 1.0,
+          "shap_log_odds": -0.3777,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "SNV status (is_snv=1.0) contributes -0.378 to log-odds"
+        },
+        {
+          "feature": "cat__clingen_moi_AD",
+          "feature_value": 1.0,
+          "shap_log_odds": -0.3507,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "Gene inheritance pattern (AD) contributes -0.351 to log-odds"
+        },
+        {
+          "feature": "num__gc_content_ref",
+          "feature_value": 0.0,
+          "shap_log_odds": -0.3055,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "num__gc_content_ref = 0.0 contributes -0.305 to log-odds"
+        }
+      ],
+      "clingen_evidence_status": "Definitive"
+    },
+    {
+      "priority_rank": 6,
+      "variant_id_norm": "9-1000000-C-T",
+      "rs_id": NaN,
+      "source_vcf_id": NaN,
+      "rs_id_status": "novel",
+      "rs_id_details": "No dbSNP rsID specified in source VCF record.",
+      "gene_symbol": "NOVEL_GENE",
+      "consequence": "unknown",
+      "annotation_status": "unannotated",
+      "ref_len": 1,
+      "alt_len": 1,
+      "indel_length_delta": 0,
+      "is_snv": 1,
+      "gc_content_ref": 1.0,
+      "is_coding_frameshift": 0,
+      "is_inframe_indel": 0,
+      "clingen_is_definitive": 0,
+      "sift_score": NaN,
+      "polyphen_score": NaN,
+      "gnomad_af": NaN,
+      "transition_transversion": "TRANSITION",
+      "variant_type": "single nucleotide variant",
+      "clingen_moi": "Uncurated",
+      "prioritization_score": 0.2743,
+      "model_classification": "Lower Priority (Benign-like)",
+      "top_shap_features": [
+        {
+          "feature": "num__clingen_is_definitive",
+          "feature_value": 0.0,
+          "shap_log_odds": -0.68,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "Definitive ClinGen curation (0.0) contributes -0.680 to log-odds"
+        },
+        {
+          "feature": "num__is_snv",
+          "feature_value": 1.0,
+          "shap_log_odds": -0.3666,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "SNV status (is_snv=1.0) contributes -0.367 to log-odds"
+        },
+        {
+          "feature": "num__gc_content_ref",
+          "feature_value": 1.0,
+          "shap_log_odds": 0.1496,
+          "effect_on_score": "Increases Model Score (+)",
+          "interpretation": "num__gc_content_ref = 1.0 contributes +0.150 to log-odds"
+        }
+      ],
+      "clingen_evidence_status": "No ClinGen Curation"
+    },
+    {
+      "priority_rank": 7,
+      "variant_id_norm": "22-39522318-C-G",
+      "rs_id": "rs1803323",
+      "source_vcf_id": "rs1803323",
+      "rs_id_status": "confirmed",
+      "rs_id_details": "Confirmed exact allele match on GRCh38 (chr22:39522318 C>G matches rs1803323).",
+      "gene_symbol": "ATF4",
+      "consequence": "missense_variant",
+      "annotation_status": "cached",
+      "ref_len": 1,
+      "alt_len": 1,
+      "indel_length_delta": 0,
+      "is_snv": 1,
+      "gc_content_ref": 1.0,
+      "is_coding_frameshift": 0,
+      "is_inframe_indel": 0,
+      "clingen_is_definitive": 0,
+      "sift_score": 0.01,
+      "polyphen_score": 0.454,
+      "gnomad_af": 0.001284,
+      "transition_transversion": "TRANSVERSION",
+      "variant_type": "single nucleotide variant",
+      "clingen_moi": "Uncurated",
+      "prioritization_score": 0.0864,
+      "model_classification": "Lower Priority (Benign-like)",
+      "top_shap_features": [
+        {
+          "feature": "num__gnomad_af",
+          "feature_value": 0.0013,
+          "shap_log_odds": -3.2067,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "gnomAD allele frequency (0.0013) contributes -3.207 to log-odds"
+        },
+        {
+          "feature": "num__polyphen_score",
+          "feature_value": 0.454,
+          "shap_log_odds": 1.2434,
+          "effect_on_score": "Increases Model Score (+)",
+          "interpretation": "PolyPhen score (0.454) contributes +1.243 to log-odds"
+        },
+        {
+          "feature": "num__clingen_is_definitive",
+          "feature_value": 0.0,
+          "shap_log_odds": -0.5367,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "Definitive ClinGen curation (0.0) contributes -0.537 to log-odds"
+        }
+      ],
+      "clingen_evidence_status": "No ClinGen Curation"
+    },
+    {
+      "priority_rank": 8,
+      "variant_id_norm": "12-123621783-G-C",
+      "rs_id": NaN,
+      "source_vcf_id": "rs200304161",
+      "rs_id_status": "unverified",
+      "rs_id_details": "Allele mismatch: rs200304161 authoritatively catalogs alternate allele(s) ['A'], not 'C'. Record is unconfirmed for this allele.",
+      "gene_symbol": "EIF2B1",
+      "consequence": "synonymous_variant",
+      "annotation_status": "cached",
+      "ref_len": 1,
+      "alt_len": 1,
+      "indel_length_delta": 0,
+      "is_snv": 1,
+      "gc_content_ref": 1.0,
+      "is_coding_frameshift": 0,
+      "is_inframe_indel": 0,
+      "clingen_is_definitive": 1,
+      "sift_score": NaN,
+      "polyphen_score": NaN,
+      "gnomad_af": 0.0001396,
+      "transition_transversion": "TRANSVERSION",
+      "variant_type": "single nucleotide variant",
+      "clingen_moi": "AR",
+      "prioritization_score": 0.0498,
+      "model_classification": "Lower Priority (Benign-like)",
+      "top_shap_features": [
+        {
+          "feature": "num__gnomad_af",
+          "feature_value": 0.0001,
+          "shap_log_odds": -3.4025,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "gnomAD allele frequency (0.0001) contributes -3.402 to log-odds"
+        },
+        {
+          "feature": "cat__transition_transversion_TRANSITION",
+          "feature_value": 0.0,
+          "shap_log_odds": 0.5525,
+          "effect_on_score": "Increases Model Score (+)",
+          "interpretation": "cat__transition_transversion_TRANSITION = 0.0 contributes +0.552 to log-odds"
+        },
+        {
+          "feature": "num__is_snv",
+          "feature_value": 1.0,
+          "shap_log_odds": -0.4142,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "SNV status (is_snv=1.0) contributes -0.414 to log-odds"
+        }
+      ],
+      "clingen_evidence_status": "Definitive"
+    },
+    {
+      "priority_rank": 9,
+      "variant_id_norm": "4-125479882-G-A",
+      "rs_id": "rs563419094",
+      "source_vcf_id": "rs563419094",
+      "rs_id_status": "confirmed",
+      "rs_id_details": "Confirmed exact allele match on GRCh38 (chr4:125479882 G>A matches rs563419094).",
+      "gene_symbol": "FAT4",
+      "consequence": "intron_variant",
+      "annotation_status": "cached",
+      "ref_len": 1,
+      "alt_len": 1,
+      "indel_length_delta": 0,
+      "is_snv": 1,
+      "gc_content_ref": 1.0,
+      "is_coding_frameshift": 0,
+      "is_inframe_indel": 0,
+      "clingen_is_definitive": 1,
+      "sift_score": NaN,
+      "polyphen_score": NaN,
+      "gnomad_af": 5.515e-05,
+      "transition_transversion": "TRANSITION",
+      "variant_type": "single nucleotide variant",
+      "clingen_moi": "AR",
+      "prioritization_score": 0.0136,
+      "model_classification": "Lower Priority (Benign-like)",
+      "top_shap_features": [
+        {
+          "feature": "num__gnomad_af",
+          "feature_value": 0.0001,
+          "shap_log_odds": -3.687,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "gnomAD allele frequency (0.0001) contributes -3.687 to log-odds"
+        },
+        {
+          "feature": "num__is_snv",
+          "feature_value": 1.0,
+          "shap_log_odds": -0.485,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "SNV status (is_snv=1.0) contributes -0.485 to log-odds"
+        },
+        {
+          "feature": "cat__transition_transversion_TRANSITION",
+          "feature_value": 1.0,
+          "shap_log_odds": -0.222,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "cat__transition_transversion_TRANSITION = 1.0 contributes -0.222 to log-odds"
+        }
+      ],
+      "clingen_evidence_status": "Definitive"
+    },
+    {
+      "priority_rank": 10,
+      "variant_id_norm": "12-123621783-G-A",
+      "rs_id": "rs200304161",
+      "source_vcf_id": "rs200304161",
+      "rs_id_status": "confirmed",
+      "rs_id_details": "Confirmed exact allele match on GRCh38 (chr12:123621783 G>A matches rs200304161).",
+      "gene_symbol": "EIF2B1",
+      "consequence": "synonymous_variant",
+      "annotation_status": "cached",
+      "ref_len": 1,
+      "alt_len": 1,
+      "indel_length_delta": 0,
+      "is_snv": 1,
+      "gc_content_ref": 1.0,
+      "is_coding_frameshift": 0,
+      "is_inframe_indel": 0,
+      "clingen_is_definitive": 1,
+      "sift_score": NaN,
+      "polyphen_score": NaN,
+      "gnomad_af": 0.0001396,
+      "transition_transversion": "TRANSITION",
+      "variant_type": "single nucleotide variant",
+      "clingen_moi": "AR",
+      "prioritization_score": 0.0136,
+      "model_classification": "Lower Priority (Benign-like)",
+      "top_shap_features": [
+        {
+          "feature": "num__gnomad_af",
+          "feature_value": 0.0001,
+          "shap_log_odds": -3.687,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "gnomAD allele frequency (0.0001) contributes -3.687 to log-odds"
+        },
+        {
+          "feature": "num__is_snv",
+          "feature_value": 1.0,
+          "shap_log_odds": -0.485,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "SNV status (is_snv=1.0) contributes -0.485 to log-odds"
+        },
+        {
+          "feature": "cat__transition_transversion_TRANSITION",
+          "feature_value": 1.0,
+          "shap_log_odds": -0.222,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "cat__transition_transversion_TRANSITION = 1.0 contributes -0.222 to log-odds"
+        }
+      ],
+      "clingen_evidence_status": "Definitive"
+    }
+  ]
+}

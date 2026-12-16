@@ -1,0 +1,5 @@
+##fileformat=VCFv4.2
+##reference=GRCh38
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+1	100	var1
+1	200	var2	A	T	.	.	.

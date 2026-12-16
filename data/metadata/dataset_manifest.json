@@ -1,0 +1,112 @@
+{
+  "project": "GeneCopilot AI",
+  "manifest_version": "2.1",
+  "last_updated": "2026-10-13",
+  "resources": [
+    {
+      "resource_name": "ClinVar Variant Summary",
+      "category": "Primary Labelled Dataset",
+      "type": "Local Downloaded Dataset",
+      "official_source_url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz",
+      "local_relative_path": "data/raw/clinvar/variant_summary.txt.gz",
+      "download_date": "2026-10-13",
+      "file_format": "GZIP compressed tab-delimited text (.txt.gz)",
+      "file_size_bytes": 455128718,
+      "file_size_mb": 434.04,
+      "checksum_md5": "54be123d3dc44e5b8c41a798a7601067",
+      "genome_assembly": "GRCh38 & GRCh37 dual representation (Filter for GRCh38)",
+      "total_records": 9290347,
+      "grch38_records": 4611511,
+      "verification_status": "VERIFIED",
+      "integrity_details": {
+        "valid": true,
+        "header_sample": "#AlleleID\tType\tName\tGeneID\tGeneSymbol\tHGNC_ID\tClinicalSignificance\tClinSigSimple\tLastEvaluated\tRS# (dbSNP)\tnsv/esv (dbVa",
+        "columns_count": 43,
+        "row1_sample": "15041\tIndel\tNM_014855.3(AP5Z1):c.80_83delinsTGCTGTAAACTGTAACTGTAAA (p.Arg27_Ile28delinsLeuLeuTer)\t9907\tAP5Z1\tHGNC:22197\t"
+      },
+      "license": "Public Domain (NCBI / NLM / NIH)"
+    },
+    {
+      "resource_name": "ClinVar Training Candidates Dataset",
+      "category": "Processed ML Candidate Panel",
+      "type": "Local Processed Dataset",
+      "official_source_url": "Derived from ClinVar GRCh38 (reconciled physical variants)",
+      "local_relative_path": "data/processed/clinvar/clinvar_training_candidates.parquet",
+      "created_date": "2026-10-13",
+      "file_format": "Apache Parquet (.parquet)",
+      "file_size_bytes": 670873,
+      "file_size_mb": 0.64,
+      "total_records": 10000,
+      "columns_count": 37,
+      "class_balance": "5,000 Pathogenic (Class 1) : 5,000 Benign (Class 0)",
+      "quality_criteria": "Stars >= 2 (100% multi-submitter consensus or expert panel)",
+      "verification_status": "VERIFIED (Zero leakage verified on 3 evaluation splits)",
+      "license": "Public Domain / CC BY 4.0 derivative"
+    },
+    {
+      "resource_name": "ClinGen Gene-Disease Validity",
+      "category": "Curated Clinical Evidence (RAG)",
+      "type": "Local Downloaded Dataset",
+      "official_source_url": "https://search.clinicalgenome.org/kb/gene-validity/download",
+      "local_relative_path": "data/raw/clingen/gene_disease_validity.csv",
+      "normalized_relative_path": "data/processed/evidence/clingen_gene_disease_validity_normalized.csv",
+      "download_date": "2026-10-13",
+      "file_format": "CSV",
+      "file_size_bytes": 1130605,
+      "file_size_mb": 1.08,
+      "checksum_md5": "ecadad3f4dfbb3fcbaaa6416eb1642c8",
+      "record_count": 3705,
+      "verification_status": "VERIFIED",
+      "license": "CC BY 4.0 / ClinGen Consortium"
+    },
+    {
+      "resource_name": "Ensembl Variant Effect Predictor (VEP)",
+      "category": "Functional Annotation Engine",
+      "type": "API-Accessible Resource with Local Verified Samples",
+      "official_source_url": "https://rest.ensembl.org/",
+      "sample_output_path": "data/processed/annotations/vep_sample_annotation.json",
+      "genome_assembly": "GRCh38 (Default API endpoint)",
+      "api_status": "VERIFIED_ONLINE",
+      "verification_status": "VERIFIED",
+      "rate_limit_policy": "Polite delay (0.35s delay, max 15 req/sec); exponential backoff",
+      "sample_verified_count": 8,
+      "license": "Open access (Ensembl / EMBL-EBI)"
+    },
+    {
+      "resource_name": "gnomAD Population Variation Data",
+      "category": "Population Allele Frequency Enrichment",
+      "type": "Targeted API & Colocated Variant Annotation",
+      "official_source_url": "https://gnomad.broadinstitute.org/",
+      "sample_output_path": "data/processed/annotations/gnomad_sample_frequencies.json",
+      "genome_assembly": "GRCh38",
+      "release": "gnomAD v3 / v4 (via Ensembl colocated_variants and GraphQL API)",
+      "handling_missing_data": "Preserved as null (never imputed as 0.0)",
+      "verification_status": "VERIFIED",
+      "sample_verified_count": 8,
+      "license": "ODC-By v1.0 (Broad Institute)"
+    },
+    {
+      "resource_name": "PubMed Scientific Literature (NCBI E-utilities)",
+      "category": "Evidence Retrieval for RAG",
+      "type": "API-Accessible Resource with Local Verified Samples",
+      "official_source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+      "sample_output_path": "data/external/pubmed/pubmed_sample_results.json",
+      "api_status": "VERIFIED_ONLINE",
+      "verification_status": "VERIFIED",
+      "rate_limit_policy": "3 requests/second (polite delay 0.35s)",
+      "sample_verified_count": 7,
+      "abstract_retrieval_method": "NCBI EFetch XML parsing for full abstract text",
+      "license": "NLM / NCBI Terms and Conditions"
+    },
+    {
+      "resource_name": "Independent Evaluation Benchmark Suite",
+      "category": "Model Benchmarking & Generalization",
+      "type": "Curated Benchmark Specification",
+      "official_source_url": "Multiple (CAGI, ClinGen Expert Panels, Temporal Split)",
+      "benchmark_design_path": "data/analysis/independent_benchmark_review.md",
+      "recommended_approach": "Prospective Temporal ClinVar Split (>=2024 submissions) + ClinGen Expert Panel Curations",
+      "verification_status": "SPECIFIED & REVIEWED",
+      "license": "Open research benchmarks"
+    }
+  ]
+}

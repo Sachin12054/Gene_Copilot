@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "input_vcf": "C:\\Users\\sachi\\Desktop\\Amrita\\Sem-7\\DNA\\Project\\test_symbolic.vcf",
+    "reference_assembly": "GRCh38",
+    "cohort_type": "patient_cohort",
+    "model_champion": "XGBoost (Gene-Held-Out Split 2)",
+    "total_variants_scored": 3,
+    "generated_timestamp": "2026-10-15T21:32:08Z",
+    "clinical_disclaimer": "DISCLAIMER: Prioritization scores represent mathematical ranking scores (0.0 to 1.0) from gradient-boosted decision trees. They are NOT clinical diagnostic probabilities or proof of disease causality. Clinical confirmation requires formal ACMG/AMP curation."
+  },
+  "ranked_candidates": [
+    {
+      "priority_rank": 1,
+      "variant_id_norm": "1-2000-A-.",
+      "rs_id": null,
+      "source_vcf_id": "var2",
+      "clinvar_variation_id": "var2",
+      "clinvar_allele_id": null,
+      "clinvar_clnsig": null,
+      "clinvar_review_status": null,
+      "clinvar_stars": 0,
+      "clinvar_disease_names": null,
+      "cohort_type": "patient_cohort",
+      "rs_id_status": "novel",
+      "rs_id_details": "No dbSNP rsID specified in source VCF record.",
+      "gene_symbol": "INTERGENIC",
+      "consequence": "unknown",
+      "annotation_status": "unannotated",
+      "ref_len": 1,
+      "alt_len": 1,
+      "indel_length_delta": 0,
+      "is_snv": 1,
+      "gc_content_ref": 0.0,
+      "is_coding_frameshift": 0,
+      "is_inframe_indel": 0,
+      "clingen_is_definitive": 0,
+      "sift_score": null,
+      "polyphen_score": null,
+      "gnomad_af": null,
+      "transition_transversion": "OTHER",
+      "variant_type": "single nucleotide variant",
+      "clingen_moi": "Uncurated",
+      "prioritization_score": 0.2349,
+      "model_classification": "Lower Priority (Benign-like)",
+      "top_shap_features": [
+        {
+          "feature": "num__clingen_is_definitive",
+          "feature_value": 0.0,
+          "shap_log_odds": -0.7692,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "Definitive ClinGen curation (0.0) contributes -0.769 to log-odds"
+        },
+        {
+          "feature": "num__is_snv",
+          "feature_value": 1.0,
+          "shap_log_odds": -0.3544,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "SNV status (is_snv=1.0) contributes -0.354 to log-odds"
+        },
+        {
+          "feature": "cat__transition_transversion_TRANSITION",
+          "feature_value": 0.0,
+          "shap_log_odds": 0.3421,
+          "effect_on_score": "Increases Model Score (+)",
+          "interpretation": "cat__transition_transversion_TRANSITION = 0.0 contributes +0.342 to log-odds"
+        }
+      ],
+      "clingen_evidence_status": "No ClinGen Curation"
+    },
+    {
+      "priority_rank": 2,
+      "variant_id_norm": "1-3000-A-C",
+      "rs_id": null,
+      "source_vcf_id": "var3",
+      "clinvar_variation_id": "var3",
+      "clinvar_allele_id": null,
+      "clinvar_clnsig": null,
+      "clinvar_review_status": null,
+      "clinvar_stars": 0,
+      "clinvar_disease_names": null,
+      "cohort_type": "patient_cohort",
+      "rs_id_status": "novel",
+      "rs_id_details": "No dbSNP rsID specified in source VCF record.",
+      "gene_symbol": "INTERGENIC",
+      "consequence": "unknown",
+      "annotation_status": "unannotated",
+      "ref_len": 1,
+      "alt_len": 1,
+      "indel_length_delta": 0,
+      "is_snv": 1,
+      "gc_content_ref": 0.0,
+      "is_coding_frameshift": 0,
+      "is_inframe_indel": 0,
+      "clingen_is_definitive": 0,
+      "sift_score": null,
+      "polyphen_score": null,
+      "gnomad_af": null,
+      "transition_transversion": "TRANSVERSION",
+      "variant_type": "single nucleotide variant",
+      "clingen_moi": "Uncurated",
+      "prioritization_score": 0.2349,
+      "model_classification": "Lower Priority (Benign-like)",
+      "top_shap_features": [
+        {
+          "feature": "num__clingen_is_definitive",
+          "feature_value": 0.0,
+          "shap_log_odds": -0.7688,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "Definitive ClinGen curation (0.0) contributes -0.769 to log-odds"
+        },
+        {
+          "feature": "num__is_snv",
+          "feature_value": 1.0,
+          "shap_log_odds": -0.3544,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "SNV status (is_snv=1.0) contributes -0.354 to log-odds"
+        },
+        {
+          "feature": "cat__transition_transversion_TRANSITION",
+          "feature_value": 0.0,
+          "shap_log_odds": 0.3421,
+          "effect_on_score": "Increases Model Score (+)",
+          "interpretation": "cat__transition_transversion_TRANSITION = 0.0 contributes +0.342 to log-odds"
+        }
+      ],
+      "clingen_evidence_status": "No ClinGen Curation"
+    },
+    {
+      "priority_rank": 3,
+      "variant_id_norm": "1-1000-A-<DEL>",
+      "rs_id": null,
+      "source_vcf_id": "var1",
+      "clinvar_variation_id": "var1",
+      "clinvar_allele_id": null,
+      "clinvar_clnsig": null,
+      "clinvar_review_status": null,
+      "clinvar_stars": 0,
+      "clinvar_disease_names": null,
+      "cohort_type": "patient_cohort",
+      "rs_id_status": "novel",
+      "rs_id_details": "No dbSNP rsID specified in source VCF record.",
+      "gene_symbol": "INTERGENIC",
+      "consequence": "unknown",
+      "annotation_status": "unannotated",
+      "ref_len": 1,
+      "alt_len": 5,
+      "indel_length_delta": 4,
+      "is_snv": 0,
+      "gc_content_ref": 0.0,
+      "is_coding_frameshift": 0,
+      "is_inframe_indel": 0,
+      "clingen_is_definitive": 0,
+      "sift_score": null,
+      "polyphen_score": null,
+      "gnomad_af": null,
+      "transition_transversion": "NON_SNV",
+      "variant_type": "Insertion",
+      "clingen_moi": "Uncurated",
+      "prioritization_score": 0.2014,
+      "model_classification": "Lower Priority (Benign-like)",
+      "top_shap_features": [
+        {
+          "feature": "num__is_snv",
+          "feature_value": 0.0,
+          "shap_log_odds": 1.2603,
+          "effect_on_score": "Increases Model Score (+)",
+          "interpretation": "For this prediction, the non-SNV feature contributes positively to the model output. This reflects a learned association in the training data and is not evidence of biological causality."
+        },
+        {
+          "feature": "num__clingen_is_definitive",
+          "feature_value": 0.0,
+          "shap_log_odds": -1.0344,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "Definitive ClinGen curation (0.0) contributes -1.034 to log-odds"
+        },
+        {
+          "feature": "num__gc_content_ref",
+          "feature_value": 0.0,
+          "shap_log_odds": -0.468,
+          "effect_on_score": "Decreases Model Score (-)",
+          "interpretation": "num__gc_content_ref = 0.0 contributes -0.468 to log-odds"
+        }
+      ],
+      "clingen_evidence_status": "No ClinGen Curation"
+    }
+  ]
+}
